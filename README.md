@@ -1,3 +1,0 @@
-# TechStack Assignment
-
-Initial commit
